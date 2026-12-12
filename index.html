@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio · AcaVibe</title>
+  <meta name="claude:search" content="Sitio web multipágina de AcaVibe, marca de playeras con identidad de Acapulco. Incluye inicio, nosotros, misión, visión, productos con precios y carrusel de imágenes y contacto, con ilustraciones de atardeceres, palmeras y la bahía en azul marino y naranja. Portafolio empresarial escolar.">
+  <meta name="description" content="AcaVibe: playeras con identidad acapulqueña. El alma del puerto.">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- ===== Encabezado con navegación (igual en todas las páginas) ===== -->
+  <header class="encabezado">
+    <div class="contenedor">
+      <a class="marca" href="index.html">
+        <img src="img/logo.png" alt="Logotipo de AcaVibe: atardecer, palmeras y olas">
+        <span><strong>AcaVibe</strong><small>Acapulco · Port Wear</small></span>
+      </a>
+      <nav aria-label="Menú principal">
+        <ul class="menu">
+        <li><a href="index.html" class="activo" aria-current="page">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="mision.html">Misión</a></li>
+        <li><a href="vision.html">Visión</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="contacto.html">Contáctanos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Carrusel de imágenes (rota automáticamente cada 5 s) ===== -->
+    <section class="carrusel" aria-roledescription="carrusel" aria-label="Imágenes de AcaVibe">
+      <h1 class="oculto">AcaVibe · El alma del puerto</h1>
+      <div class="pista" id="pista" tabindex="0">
+        <a class="slide" href="productos.html" aria-label="1 de 6: El alma del puerto">
+          <picture>
+            <source media="(max-width: 700px)" srcset="img/carrusel-1-movil.jpg">
+            <img src="img/carrusel-1.jpg" alt="Joven con playera AcaVibe en la Costera de Acapulco. El alma del puerto: playeras streetwear con el auténtico espíritu de Acapulco." fetchpriority="high">
+          </picture>
+            <span class="leyenda"><b>El alma del puerto</b><span>Playeras streetwear con el auténtico espíritu de Acapulco.</span><em>Comprar ahora →</em></span>
+        </a>
+        <a class="slide" href="productos.html" aria-label="2 de 6: Espíritu costero, estilo urbano">
+          <picture>
+            <source media="(max-width: 700px)" srcset="img/carrusel-2-movil.jpg">
+            <img src="img/carrusel-2.jpg" alt="Amigos con playeras AcaVibe en la playa. Espíritu costero, estilo urbano." loading="lazy">
+          </picture>
+            <span class="leyenda"><b>Espíritu costero, estilo urbano</b><span>Comodidad 100% algodón para vivir el puerto a tu manera.</span><em>Explorar colección →</em></span>
+        </a>
+        <a class="slide" href="productos.html" aria-label="3 de 6: Diseño original, orgullo acapulqueño">
+          <picture>
+            <source media="(max-width: 700px)" srcset="img/carrusel-3-movil.jpg">
+            <img src="img/carrusel-3.jpg" alt="Playeras AcaVibe sobre una mesa de madera. Diseño original, orgullo acapulqueño." loading="lazy">
+          </picture>
+            <span class="leyenda"><b>Diseño original, orgullo acapulqueño</b><span>Serigrafía de alta densidad y algodón peinado de 200 g.</span><em>Ver detalles →</em></span>
+        </a>
+        <a class="slide" href="productos.html" aria-label="4 de 6: Colección Puerto Street">
+          <picture>
+            <source media="(max-width: 700px)" srcset="img/carrusel-4-movil.jpg">
+            <img src="img/carrusel-4.jpg" alt="Modelo con playera de la Colección Puerto Street, estilo oversized." loading="lazy">
+          </picture>
+        </a>
+        <a class="slide" href="productos.html" aria-label="5 de 6: Colección Atardecer">
+          <picture>
+            <source media="(max-width: 700px)" srcset="img/carrusel-5-movil.jpg">
+            <img src="img/carrusel-5.jpg" alt="Clienta con playera de la Colección Atardecer en la playa." loading="lazy">
+          </picture>
+        </a>
+        <a class="slide" href="nosotros.html" aria-label="6 de 6: Nuestra historia y taller">
+          <picture>
+            <source media="(max-width: 700px)" srcset="img/carrusel-6-movil.jpg">
+            <img src="img/carrusel-6.jpg" alt="Taller de serigrafía AcaVibe: nuestra historia y proceso." loading="lazy">
+          </picture>
+        </a>
+      </div>
+      <button class="flecha anterior" type="button" aria-label="Imagen anterior">‹</button>
+      <button class="flecha siguiente" type="button" aria-label="Imagen siguiente">›</button>
+      <div class="puntos"><button type="button" aria-label="Ir a la imagen 1"></button><button type="button" aria-label="Ir a la imagen 2"></button><button type="button" aria-label="Ir a la imagen 3"></button><button type="button" aria-label="Ir a la imagen 4"></button><button type="button" aria-label="Ir a la imagen 5"></button><button type="button" aria-label="Ir a la imagen 6"></button></div>
+      <div class="barra"></div>
+    </section>
+
+    <!-- ===== Presentación ===== -->
+    <section class="seccion">
+      <div class="contenedor dos-col">
+        <div>
+          <span class="etiqueta">Acapulco · Port Wear</span>
+          <h2>Ropa urbana y playera hecha en el puerto</h2>
+          <p>AcaVibe es una marca originaria de Acapulco, Guerrero, dedicada al diseño y comercialización de playeras de alta calidad con identidad local.</p>
+          <p>Fusionamos la esencia nostálgica y vibrante del puerto —sus atardeceres, playas y cultura costeña— con cortes modernos (oversized y regular fit) y estampados duraderos. Creamos prendas auténticas para los acapulqueños orgullosos de sus raíces y para los turistas que buscan un recuerdo con estilo, lejos de los souvenirs genéricos.</p>
+        </div>
+        <img class="vertical" src="img/playera-espalda.jpg" alt="Playera AcaVibe azul marino con el diseño El alma del puerto en la espalda">
+      </div>
+    </section>
+
+
+    <!-- ===== Video comercial ===== -->
+    <section class="seccion marino" id="comercial">
+      <div class="contenedor">
+        <span class="etiqueta">Comercial</span>
+        <h2>Conoce AcaVibe en un minuto</h2>
+        <p class="intro">Nuestra historia, misión, productos y precios en un solo video.</p>
+        <video class="video" controls playsinline preload="metadata" poster="video/portada.jpg">
+          <source src="video/comercial.mp4" type="video/mp4">
+          Tu navegador no puede reproducir este video.
+        </video>
+      </div>
+    </section>
+
+    <!-- ===== Enlaces a las secciones ===== -->
+    <section class="seccion arena">
+      <div class="contenedor">
+        <span class="etiqueta">Explora el sitio</span>
+        <h2>Conoce AcaVibe</h2>
+        <p class="intro">Recorre cada sección para conocer nuestra historia, lo que hacemos y hacia dónde vamos.</p>
+        <div class="rejilla">
+        <article class="tarjeta">
+          <img src="img/nosotros.jpg" alt="Taller de serigrafía AcaVibe">
+          <div class="cuerpo">
+            <h3>Nosotros</h3>
+            <p>Quiénes somos, cómo nació la marca en 2026 y los valores que nos guían.</p>
+            <a class="mas" href="nosotros.html">Ir a Nosotros</a>
+          </div>
+        </article>
+        <article class="tarjeta">
+          <img src="img/mision.jpg" alt="Joven con playera AcaVibe en la Costera">
+          <div class="cuerpo">
+            <h3>Misión</h3>
+            <p>Lo que hacemos todos los días: playeras con identidad, calidad y estilo.</p>
+            <a class="mas" href="mision.html">Ir a Misión</a>
+          </div>
+        </article>
+        <article class="tarjeta">
+          <img src="img/vision.jpg" alt="Amigos con playeras AcaVibe en la playa">
+          <div class="cuerpo">
+            <h3>Visión</h3>
+            <p>A dónde queremos llegar en los próximos tres años.</p>
+            <a class="mas" href="vision.html">Ir a Visión</a>
+          </div>
+        </article>
+        <article class="tarjeta">
+          <img src="img/productos.jpg" alt="Playeras AcaVibe sobre una mesa de madera">
+          <div class="cuerpo">
+            <h3>Productos</h3>
+            <p>Nuestras líneas de playeras y paquetes, con imágenes y precios.</p>
+            <a class="mas" href="productos.html">Ir a Productos</a>
+          </div>
+        </article>
+        <article class="tarjeta">
+          <img src="img/contacto.jpg" alt="Clienta con playera AcaVibe en la playa al atardecer">
+          <div class="cuerpo">
+            <h3>Contáctanos</h3>
+            <p>Escríbenos, haz un pedido personalizado o visítanos en el puerto.</p>
+            <a class="mas" href="contacto.html">Ir a Contáctanos</a>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Productos destacados ===== -->
+    <section class="seccion arena">
+      <div class="contenedor">
+        <span class="etiqueta">Lo más vendido</span>
+        <h2>Productos destacados</h2>
+        <p class="intro">Tres formas de llevarte el puerto contigo. Consulta todas las líneas y paquetes en la sección de productos.</p>
+        <div class="productos">
+          <article class="producto">
+            <span class="distintivo">Básica</span>
+            <div class="foto"><img src="img/prod-esencial.jpg" alt="Playera blanca Línea Esencial con estampado frontal pequeño"></div>
+            <div class="cuerpo">
+              <h3>Línea Esencial</h3>
+              <p class="desc">Regular fit, algodón 100% (180 g) y estampado frontal minimalista.</p>
+              <div class="precio"><b>$249 – $279</b><small>MXN</small></div>
+            </div>
+          </article>
+          <article class="producto">
+            <span class="distintivo naranja">Favorita</span>
+            <div class="foto"><img src="img/prod-street.jpg" alt="Modelo con playera oversized Puerto Street"></div>
+            <div class="cuerpo">
+              <h3>Línea Puerto Street</h3>
+              <p class="desc">Oversized de alto gramaje (220 g) con ilustración grande en espalda.</p>
+              <div class="precio"><b>$329 – $369</b><small>MXN</small></div>
+            </div>
+          </article>
+          <article class="producto">
+            <span class="distintivo">Para dos</span>
+            <div class="foto"><img src="img/prod-duo.jpg" alt="Dos playeras AcaVibe, azul marino y blanca"></div>
+            <div class="cuerpo">
+              <h3>Paquete Dúo / Pareja</h3>
+              <p class="desc">Dos playeras de cualquier colección. Ideal para turistas o parejas.</p>
+              <div class="precio"><b>$550 – $620</b><small>MXN</small></div>
+            </div>
+          </article>
+        </div>
+        <div class="botones"><a class="boton" href="productos.html">Ver todos los productos</a></div>
+      </div>
+    </section>
+
+    <!-- ===== Resultados de la prueba piloto ===== -->
+    <section class="seccion marino">
+      <div class="contenedor">
+        <span class="etiqueta">Prueba piloto</span>
+        <h2>Nuestro primer lote, en números</h2>
+        <p class="intro">Lanzamos un lote inicial de la colección “Atardecer en la Bahía” y vendimos por Instagram y recomendación de boca en boca.</p>
+        <div class="cifras">
+          <div class="cifra"><b>50</b><span>piezas en el lote inicial</span></div>
+          <div class="cifra"><b>18 días</b><span>para agotar el lote completo</span></div>
+          <div class="cifra"><b>94%</b><span>calificó el diseño y la tela como “Excelente”</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Testimonio ===== -->
+    <section class="seccion">
+      <div class="contenedor dos-col">
+        <div>
+          <span class="etiqueta">Lo que dicen nuestros clientes</span>
+          <h2>No parece la típica playera de turista</h2>
+          <p>Diseños originales, tela fresca para el calor de la Costera y una ilustración que se queda contigo.</p>
+        </div>
+        <blockquote class="testimonio">
+          “Me encantó que no parece la típica playera de turista; la tela está súper fresca para el calor de la Costera y el dibujo de los veleros se ve increíble.”
+          <footer>— Sofía M., 19 años (Acapulco, Gro.)</footer>
+        </blockquote>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Pie de página ===== -->
+  <footer class="pie">
+    <div class="contenedor">
+      <div>
+        <a class="marca" href="index.html">
+          <img src="img/logo.png" alt="">
+          <span><strong>AcaVibe</strong><small>El alma del puerto</small></span>
+        </a>
+        <p>Playeras con identidad acapulqueña: diseños originales, algodón fresco y serigrafía que resiste el sol y el mar.</p>
+      </div>
+      <div>
+        <h4>Secciones</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="mision.html">Misión</a></li>
+          <li><a href="vision.html">Visión</a></li>
+          <li><a href="productos.html">Productos</a></li>
+          <li><a href="contacto.html">Contáctanos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Encuéntranos</h4>
+        <ul>
+          <li>Acapulco, Guerrero, México</li>
+          <li>Instagram y TikTok: @acavibe.aca</li>
+          <li>contacto@acavibe.mx</li>
+        </ul>
+      </div>
+      <div class="creditos">
+        <span>© 2026 AcaVibe · Todos los derechos reservados.</span>
+        <span>Portafolio Empresarial Educativo · Tercer parcial</span>
+      </div>
+    </div>
+  </footer>
+  <script src="js/carrusel.js"></script>
+</body>
+</html>
